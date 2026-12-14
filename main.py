@@ -2,10 +2,10 @@
 
 import os
 
-# Version 3: facts only, brother replies.
+# Version 4: haiku fixes the sink.
 LINE = (
-    "The assistant proofread my apology to my brother and removed "
-    "the apology, leaving only the facts. He replied within a minute."
+    "I said 'make it shorter' three times; the assistant sent my "
+    "landlord a haiku, and he fixed the sink out of respect."
 )
 
 
