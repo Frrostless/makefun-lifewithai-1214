@@ -2,10 +2,10 @@
 
 import os
 
-# Version 1 (champion): the summary that cost a bed.
+# Version 5: sister forgives the assistant.
 LINE = (
-    "My assistant summarized my wife's three-page text as 'she's fine.' "
-    "She was not fine, and now I sleep next to the summary."
+    "I let it draft my apology; my sister forgave the assistant "
+    "and asked if I was available to learn from it."
 )
 
 
