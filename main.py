@@ -2,10 +2,10 @@
 
 import os
 
-# Version 1 (champion): the summary that cost a bed.
+# Version 2: counted at question one.
 LINE = (
-    "My assistant summarized my wife's three-page text as 'she's fine.' "
-    "She was not fine, and now I sleep next to the summary."
+    "The assistant has heard me say 'one last question' 214 times. "
+    "Last night it answered, 'That's what you said at question one.'"
 )
 
 
