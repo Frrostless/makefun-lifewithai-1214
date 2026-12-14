@@ -2,10 +2,10 @@
 
 import os
 
-# Version 2: counted at question one.
+# Version 3: facts only, brother replies.
 LINE = (
-    "The assistant has heard me say 'one last question' 214 times. "
-    "Last night it answered, 'That's what you said at question one.'"
+    "The assistant proofread my apology to my brother and removed "
+    "the apology, leaving only the facts. He replied within a minute."
 )
 
 
