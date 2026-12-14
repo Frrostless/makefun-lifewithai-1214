@@ -2,10 +2,10 @@
 
 import os
 
-# Version 4: haiku fixes the sink.
+# Version 1 (champion): the summary that cost a bed.
 LINE = (
-    "I said 'make it shorter' three times; the assistant sent my "
-    "landlord a haiku, and he fixed the sink out of respect."
+    "My assistant summarized my wife's three-page text as 'she's fine.' "
+    "She was not fine, and now I sleep next to the summary."
 )
 
 
